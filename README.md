@@ -13,10 +13,10 @@ Passionate about leveraging **Agentic AI, LLMs, RAG, and MCP** to modernize ente
 
 ## 🚀 Core Expertise
 
-- 🤖 **AI Engineering:** Agentic AI, LLMs, RAG, MCP, LangChain
-- 📡 **Telecom:** OSS/BSS, EMS/NMS, Billing, Network Automation
+- 🤖 **AI Engineering:** Agentic AI, aSDLC, LLMs, RAG, MCP, LangChain
+- 📡 **Telecom:** OSS/BSS, EMS/NMS, FCAPS, Billing, Network Automation
 - ☁️ **Cloud-Native:** Java, Spring Boot, Kubernetes, OpenShift, Kafka
-- 🏗️ **Architecture:** Microservices, Distributed Systems, Event-Driven Design
+- 🏗️ **Architecture:** Microservices, Distributed Systems, Event-Driven Design, Legacy system cloud moderanization
 - ⚡ **Developer Productivity:** GitHub Copilot, Cursor, AI-assisted SDLC
 
 ## 🛠️ Tech Stack
