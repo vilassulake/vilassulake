@@ -21,7 +21,7 @@ Passionate about leveraging **Agentic AI, LLMs, RAG, and MCP** to modernize ente
 
 ## 🛠️ Tech Stack
 
-**Languages:** Java, Python, Go, SQL  
+**Languages:** Java, Python, SQL  
 **Backend:** Spring Boot, Kafka, REST, gRPC  
 **Cloud:** Kubernetes, OpenShift, Docker, Helm  
 **AI:** LangChain, RAG, MCP, Vector Databases  
@@ -30,3 +30,4 @@ Passionate about leveraging **Agentic AI, LLMs, RAG, and MCP** to modernize ente
 ## 🔗 Connect
 
 💻 [GitHub](https://github.com/vilassulake)
+💻 [LinkedIn] (https://www.linkedin.com/in/vilassulake/)
